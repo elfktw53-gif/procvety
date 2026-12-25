@@ -1,0 +1,95 @@
+/* Бренд клиента: ProЦветы (ПроЦветы), творческая студия цветов Марины, Елец.
+   Палитра А «Пудра + лес» из брифа – совпадает с пудрово-розовой упаковкой и зелёными листьями логотипа.
+   Имена переменных сохранены по Brand/_template/tokens.css; ниже – алиасы для каркаса «Продающий» (VS-36). */
+
+/* Google Fonts Tenor Sans + Onest (400–700) подключены <link> в <head> сайта. */
+
+:root {
+  --brand-primary: #2f6b4d;
+  --brand-primary-dark: #24553c;
+  --brand-accent: #2f6b4d;
+  --brand-ink: #1d2a22;
+  --brand-paper: #f8f1ed;
+  --brand-white: #fffaf8;
+  --brand-surface: #fffaf8;
+  --brand-muted: #5a675f;
+  --brand-line: #e3d6cf;
+  --brand-powder: #f2e7e2;
+  --brand-on-accent: #f8f3ef;
+  --brand-success: #2f6b4d;
+  --brand-error: #a61f33;
+  --brand-hair: color-mix(in srgb, var(--brand-ink) 14%, transparent);
+  --brand-tint: color-mix(in srgb, var(--brand-primary) 12%, var(--brand-surface));
+  --brand-shadow: 0 16px 40px -16px rgb(74 44 40 / 0.2);
+
+  --font-display: 'Tenor Sans', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Onest', 'Segoe UI', system-ui, sans-serif;
+
+  /* Пять кеглей (14 / 16 / 20 / 32 / 48) – общая шкала бренда и норматива 10.6 design-skill */
+  --text-s: 0.875rem;
+  --text-base: 1rem;
+  --text-m: 1.25rem;
+  --text-l: 2rem;
+  --text-xl: 3rem;
+  --text-2xl: 2.5rem;
+  --text-3xl: 3rem;
+
+  --leading-tight: 1.06;
+  --leading-body: 1.6;
+  --measure: 62ch;
+
+  /* Радиусы: поверхности 16px, кнопки и чипы – капсула */
+  --radius-s: 12px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-pill: 999px;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6.5rem;
+
+  /* Алиасы движка «Продающий» – цвета и шрифты сайта идут только из бренда */
+  --c-canvas: var(--brand-paper);
+  --c-surface: var(--brand-surface);
+  --c-ink: var(--brand-ink);
+  --c-ink-soft: var(--brand-muted);
+  --c-accent: var(--brand-primary);
+  --c-accent-ink: var(--brand-on-accent);
+  --c-accent-deep: var(--brand-primary-dark);
+  --f-display: var(--font-display);
+  --f-text: var(--font-body);
+}
+
+/* Палитра Б «Тёмный лес + пудра» каркаса cvety – включается на <html data-palette="б">.
+   Роли те же, поэтому --c-* и hair/tint пересчитываются на <html> автоматически. */
+:root[data-palette="б"] {
+  --brand-primary: #e8b4ae;
+  --brand-primary-dark: #e8b4ae;
+  --brand-accent: #e8b4ae;
+  --brand-ink: #f4ece7;
+  --brand-paper: #0f1a14;
+  --brand-white: #182520;
+  --brand-surface: #182520;
+  --brand-muted: #b1b7ac;
+  --brand-line: #2b3a31;
+  --brand-powder: #182520;
+  --brand-on-accent: #2b1517;
+}
+
+/* Палитра В «Слива + янтарь» каркаса cvety – <html data-palette="в"> */
+:root[data-palette="в"] {
+  --brand-primary: #e4b45f;
+  --brand-primary-dark: #e4b45f;
+  --brand-accent: #e4b45f;
+  --brand-ink: #f1ebe4;
+  --brand-paper: #1a1420;
+  --brand-white: #241b2b;
+  --brand-surface: #241b2b;
+  --brand-muted: #b4a9b0;
+  --brand-line: #372d3e;
+  --brand-powder: #241b2b;
+  --brand-on-accent: #241608;
+}
